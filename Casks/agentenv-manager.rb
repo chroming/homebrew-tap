@@ -1,9 +1,9 @@
 cask "agentenv-manager" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.5"
-  sha256 arm:   "4ce2deeca31f689a3db9e47160e7ff9824d9d2243621ef3750aa9168f580f9f9",
-         intel: "4db7cb01d8fe9f4f927e164cbf926ab417438d4da43db38fba1c925a62883767"
+  version "0.2.6"
+  sha256 arm:   "b4a7f431b4f98ebccdff689b71a0709d1430b2851409aa783ebb285ebca9c70f",
+         intel: "c3c32b30df76021da9877a9e0b4f71f0baa5772615c9b33be1749e015c863a2f"
 
   url "https://github.com/chroming/agentenv-manager/releases/download/v#{version}/AgentEnv-Manager-#{version}-mac-#{arch}-homebrew.dmg"
   name "AgentEnv Manager"
